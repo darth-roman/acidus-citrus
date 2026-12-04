@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulation</title>
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <h1>Add a New Parfum</h1>
+
+    <form action="#" method="post">
+        <div class="input">
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="input">
+            <label for="note">Scent note (what you smell)</label><br>
+            <input type="text" id="note" name="note" placeholder="e.g. citrus, vanilla, woody" value="vanilla" required>
+        </div>
+
+        <div class="input">
+            <label for="price">Price (DZD)</label><br>
+            <input type="number" id="price" name="price" min="0" step="1" required>
+        </div>
+
+        <div class="input">
+            <label for="gender">Target gender</label><br>
+            <select id="gender" name="gender" required>
+                <option value="" selected disabled>-- Choose --</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="unisex">Unisex</option>
+            </select>
+        </div>
+
+        <div class="input">
+            <label for="quantity">Quantity in store</label><br>
+            <input type="number" id="quantity" name="quantity" min="0" step="1" required>
+        </div>
+
+        <div class="input">
+            <label for="volume">Volume (ml)</label><br>
+            <input type="number" id="volume" name="volume" min="1" step="1" required>
+        </div>
+
+        <div class="input">
+            <button type="submit" id="btn-add">Add parfum</button>
+        </div>
+    </form>
+
+    <div class="perfums">
+        
+    </div>
+</body>
+</html>
