@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping list</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="sheet">
+    <h1>Shopping list</h1>
+    <form id="item-form" class="add">
+      <label for="item-input" class="sr-only">Item</label>
+      <input id="item-input" type="text" placeholder="Add an item..." autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+    <p id="summary" class="summary">0 items</p>
+    <ul id="list" class="list"></ul>
+  </main>
+</body>
+</html>

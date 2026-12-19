@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theme switcher and counter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <h1>My page</h1>
+    <button id="theme-btn" class="pill" type="button">Switch to dark</button>
+  </header>
+
+  <main class="panel">
+    <p class="label">Counter</p>
+    <p class="value"><span id="count">0</span></p>
+    <div class="row">
+      <button class="step" data-step="-1">-1</button>
+      <button class="step" data-step="1">+1</button>
+      <button class="step" data-step="5">+5</button>
+    </div>
+    <button id="reset" class="ghost">Reset</button>
+  </main>
+</body>
+</html>
